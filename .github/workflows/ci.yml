@@ -3,9 +3,9 @@ name: TicketRouter CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, colab-ticketrouter-work]
   pull_request:
-    branches: [main]
+    branches: [main, colab-ticketrouter-work]
 
 permissions:
   contents: read
